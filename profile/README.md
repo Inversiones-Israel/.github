@@ -2,8 +2,6 @@
 
 <img src="./banner.jpg" alt="Inversiones Israel" width="100%" />
 
-**Comercialización al por mayor y menor de insumos agrícolas, fertilizantes e insecticidas.**
-
 [![Ubicación](https://img.shields.io/badge/Ubicación-Tumbes%2C%20Perú-2ea44f?style=flat-square&logo=googlemaps&logoColor=white)](https://maps.app.goo.gl/GXMprRLczvPtK98z7)
 [![Contacto](https://img.shields.io/badge/Contacto-Correo%20Corporativo-0078D4?style=flat-square&logo=gmail&logoColor=white)](mailto:inversionesisrael.15.16@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Inversiones--Israel-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Inversiones-Israel)
