@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./banner.jpg" alt="Inversiones Israel" width="380" />
+<img src="./banner.jpg" alt="Inversiones Israel" width="100%" />
 
 <br><br>
 
