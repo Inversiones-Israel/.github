@@ -1,6 +1,8 @@
 <div align="center">
 
-# Inversiones Israel
+<img src="./logo.png" alt="Inversiones Israel" width="380" />
+
+<br><br>
 
 **Comercialización al por mayor y menor de insumos agrícolas, fertilizantes e insecticidas.**
 
