@@ -2,8 +2,6 @@
 
 <img src="./banner.jpg" alt="Inversiones Israel" width="100%" />
 
-<br><br>
-
 **Comercialización al por mayor y menor de insumos agrícolas, fertilizantes e insecticidas.**
 
 [![Ubicación](https://img.shields.io/badge/Ubicación-Tumbes%2C%20Perú-2ea44f?style=flat-square&logo=googlemaps&logoColor=white)](https://maps.app.goo.gl/GXMprRLczvPtK98z7)
